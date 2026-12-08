@@ -1,3 +1,6 @@
+> [!WARNING]
+> **This repository is archived and no longer maintained.** It is an unmodified fork of [carturoch/ex_uc](https://github.com/carturoch/ex_uc) with no Stord changes. Use the upstream project instead.
+
 # ExUc - Elixir Unit Converter
 
 [![Build Status](https://travis-ci.org/carturoch/ex_uc.svg?branch=master)](https://travis-ci.org/carturoch/ex_uc)
